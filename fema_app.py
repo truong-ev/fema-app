@@ -13,7 +13,7 @@ import pandas as pd
 
 st.title("FEMA Disaster Relief Dashboard")
 
-df = pd.read_csv("/content/IndividualAssistanceHousingRegistrantsLargeDisasters.csv")
+df = pd.read_csv("IndividualAssistanceHousingRegistrantsLargeDisasters.csv")
 
 st.subheader("Data Preview")
 st.write(df.head())
